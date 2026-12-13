@@ -6,6 +6,9 @@ password = "Admin@123"
 def addition(a, b):
     return a + b
 
+def addition(a, b):
+    return a + b
+
 def calculate()
     x = 10
     y =20 
